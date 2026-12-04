@@ -8,5 +8,6 @@ import { RouterOutlet } from '@angular/router';
   templateUrl: './app.html',
 })
 export class App {
-  protected readonly title = signal('Angular');
+  protected readonly title = signal('AngularTS');
+  public field: string = 'st55807_AnulgarLAB01'
 }
