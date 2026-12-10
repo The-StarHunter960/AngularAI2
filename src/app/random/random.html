@@ -1,0 +1,14 @@
+<!-- <p>random works!</p> -->
+
+<div style="border: 1px solid #ccc; padding: 15px; margin-bottom: 15px; border-radius: 5px;">
+  <h3>Losowanie z zakresu 1 - {{ max }}</h3>
+  <p>Wylosowana liczba: <strong>{{ currentNumber }}</strong></p>
+
+  <p [style.color]="isLowerOrEqual() ? 'green' : 'red'">
+    {{ isLowerOrEqual()
+        ? 'Liczba jest mniejsza lub rowna polowie maksimum (' + (0.5 * max) + ')'
+        : 'Liczba jest wieksza od polowy maksimum (' + (0.5 * max) + ')' }}
+  </p>
+
+  <button (click)="generate()">Losuj</button>
+</div>
